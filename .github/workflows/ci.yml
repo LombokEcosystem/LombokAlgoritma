@@ -199,6 +199,7 @@ jobs:
         with:
           version: v2.5.0
           working-directory: go
+          verify: false
 
   python:
     name: Python ${{ matrix.python }}
